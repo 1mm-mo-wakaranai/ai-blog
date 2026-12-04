@@ -23,6 +23,8 @@ cover:
   relative: true
   hidden: false
 ---
+> **2026年11月27日追記**：11月26日から、日本でもClaude Duetの研究プレビューが始まりました。対象はPro・Max・Ultraプランで、ウェイトリストに登録した人から順に招待されます。くわしくは[日本開始の記事](/posts/claude-duet-japan-waitlist/)をご覧ください。
+
 ## この記事で分かること
 {{< chat name="初心者ちゃん" icon="/images/rin-icon.png" direction="left" >}}
 「Claude Duet」っていう、自分から動くAIが出たってニュースで見たの。それって、私のスマホのClaudeでも使えるの？
